@@ -1,0 +1,5 @@
+# Ignore configuration files with sensitive data
+/config/env.php
+
+# Ignore macOS system files
+.DS_Store
